@@ -1,0 +1,5 @@
+metric_group,n_metrics_tested,n_significant,share_significant,strongest_metric,strongest_correlation,mean_abs_correlation
+Technical distortions,9,0,0.0,piqe_avg_noise_distorted,0.4482332728881796,0.21421237080235794
+Aesthetic appeal,21,0,0.0,nima_prob_rating_8,-0.43789114893821013,0.13414339166883446
+Sharpness / Color / Texture,20,0,0.0,opencv_saturation_std,-0.7131370139850851,0.1960766334635317
+Other,1,0,0.0,image_no_tag,0.41166297278484415,0.3428383586557602

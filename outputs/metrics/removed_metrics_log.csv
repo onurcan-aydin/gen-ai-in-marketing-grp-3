@@ -1,0 +1,5 @@
+metric_name,reason_removed,unique_value_count,non_null_count
+opencv_texture_glcm_contrast,all_zero,1,30
+opencv_texture_glcm_correlation,all_zero,1,30
+opencv_texture_glcm_energy,all_zero,1,30
+opencv_texture_glcm_homogeneity,all_zero,1,30

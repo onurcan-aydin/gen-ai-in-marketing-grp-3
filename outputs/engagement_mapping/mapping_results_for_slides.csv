@@ -1,0 +1,46 @@
+engagement_outcome,metric_name,metric_group,spearman_r,fdr_q,direction,strength_bucket,rank_within_outcome
+eng_like_rate,opencv_saturation_std,Sharpness / Color / Texture,-0.7131370139850851,0.14478534331215134,Negative,Strong,1
+eng_like_rate,opencv_contrast_rms,Sharpness / Color / Texture,-0.6184095409494722,0.2378902209891415,Negative,Strong,2
+eng_like_rate,opencv_brightness_std_luma,Sharpness / Color / Texture,-0.6184095409494722,0.2378902209891415,Negative,Strong,3
+eng_like_rate,opencv_brightness_mean_luma,Sharpness / Color / Texture,-0.5808760138976257,0.2953289470857585,Negative,Strong,4
+eng_like_rate,opencv_contrast_michelson,Sharpness / Color / Texture,-0.48418569150108987,0.6876188226512816,Negative,Strong,5
+eng_like_rate,nima_prob_rating_8,Aesthetic appeal,-0.43789114893821013,0.7813620564955208,Negative,Strong,6
+eng_like_rate,opencv_sharp_tenengrad_var,Sharpness / Color / Texture,-0.41823073000629046,0.7813620564955208,Negative,Strong,7
+eng_like_rate,nima_prob_rating_5,Aesthetic appeal,-0.4164434191942978,0.7813620564955208,Negative,Strong,8
+eng_like_rate,piqe_score,Technical distortions,0.3699733380824877,0.985509813214369,Positive,Moderate,9
+eng_like_rate,nima_prob_rating_4,Aesthetic appeal,0.35567485158654616,0.985509813214369,Positive,Moderate,10
+eng_like_rate,nima_prob_rating_7,Aesthetic appeal,0.3199286353466923,0.994956109626683,Positive,Moderate,11
+eng_like_rate,brisque_score,Technical distortions,-0.3127793920987215,0.994956109626683,Negative,Moderate,12
+eng_like_rate,opencv_colorfulness_hasler_susstrunk,Sharpness / Color / Texture,-0.2841824191068384,0.994956109626683,Negative,Moderate,13
+eng_like_rate,opencv_sharp_laplacian_var,Sharpness / Color / Texture,-0.257372756926948,0.994956109626683,Negative,Moderate,14
+eng_like_rate,nima_skewness,Aesthetic appeal,0.24664889205499183,0.994956109626683,Positive,Weak,15
+eng_comment_rate,opencv_contrast_michelson,Sharpness / Color / Texture,-0.5427736229401458,0.5614741617236825,Negative,Strong,1
+eng_comment_rate,opencv_brightness_mean_luma,Sharpness / Color / Texture,-0.4775829468227213,0.6585125412558755,Negative,Strong,2
+eng_comment_rate,piqe_distorted_block_ratio,Technical distortions,-0.43316039069258383,0.6585125412558755,Negative,Strong,3
+eng_comment_rate,piqe_activity_blocks,Technical distortions,-0.3958285511366228,0.6585125412558755,Negative,Moderate,4
+eng_comment_rate,image_no_tag,Other,0.38986363005936425,0.6585125412558755,Positive,Moderate,5
+eng_comment_rate,piqe_distorted_blocks,Technical distortions,-0.3775317749365138,0.6585125412558755,Negative,Moderate,6
+eng_comment_rate,piqe_total_blocks,Technical distortions,-0.3775317749365138,0.6585125412558755,Negative,Moderate,7
+eng_comment_rate,piqe_noise_blocks,Technical distortions,-0.36545062119831995,0.6585125412558755,Negative,Moderate,8
+eng_comment_rate,nima_prob_rating_9,Aesthetic appeal,0.3521768124869591,0.6653701315510312,Positive,Moderate,9
+eng_comment_rate,opencv_texture_glcm_energy,Sharpness / Color / Texture,0.3196881766486787,0.7199262696009844,Positive,Moderate,10
+eng_comment_rate,nima_prob_rating_7,Aesthetic appeal,0.312540676764257,0.7199262696009844,Positive,Moderate,11
+eng_comment_rate,piqe_score,Technical distortions,0.30149454057924174,0.7199262696009844,Positive,Moderate,12
+eng_comment_rate,nima_prob_rating_1,Aesthetic appeal,-0.2709552228912582,0.7199262696009844,Negative,Moderate,13
+eng_comment_rate,nima_prob_rating_5,Aesthetic appeal,-0.2709552228912582,0.7199262696009844,Negative,Moderate,14
+eng_comment_rate,opencv_edge_density_canny,Sharpness / Color / Texture,-0.2566602231224148,0.7199262696009844,Negative,Moderate,15
+eng_total_rate,piqe_avg_noise_distorted,Technical distortions,0.4482332728881796,0.8665483107179602,Positive,Strong,1
+eng_total_rate,opencv_brightness_mean_luma,Sharpness / Color / Texture,-0.4175932917205202,0.8665483107179602,Negative,Strong,2
+eng_total_rate,image_no_tag,Other,0.41166297278484415,0.8665483107179602,Positive,Strong,3
+eng_total_rate,nima_prob_rating_7,Aesthetic appeal,0.30541142518731534,0.9614366959892554,Positive,Moderate,4
+eng_total_rate,piqe_avg_activity_distorted,Technical distortions,0.2866320818910079,0.9614366959892554,Positive,Moderate,5
+eng_total_rate,opencv_blur_fft_highfreq_ratio,Sharpness / Color / Texture,0.27724241024285423,0.9614366959892554,Positive,Moderate,6
+eng_total_rate,piqe_distorted_block_ratio,Technical distortions,-0.25759953389549134,0.9614366959892554,Negative,Moderate,7
+eng_total_rate,piqe_distorted_blocks,Technical distortions,-0.25109746985177456,0.9614366959892554,Negative,Moderate,8
+eng_total_rate,piqe_total_blocks,Technical distortions,-0.25109746985177456,0.9614366959892554,Negative,Moderate,9
+eng_total_rate,piqe_activity_blocks,Technical distortions,-0.25023206275893417,0.9614366959892554,Negative,Moderate,10
+eng_total_rate,piqe_noise_blocks,Technical distortions,-0.2351160564128129,0.9614366959892554,Negative,Weak,11
+eng_total_rate,opencv_sharp_tenengrad_mean,Sharpness / Color / Texture,0.1868050464737948,0.9614366959892554,Positive,Weak,12
+eng_total_rate,opencv_sharp_laplacian_var,Sharpness / Color / Texture,0.18136892078275849,0.9614366959892554,Positive,Weak,13
+eng_total_rate,opencv_contrast_michelson,Sharpness / Color / Texture,-0.18037313290517198,0.9614366959892554,Negative,Weak,14
+eng_total_rate,opencv_edge_mean_gradient,Sharpness / Color / Texture,0.17692118158100145,0.9614366959892554,Positive,Weak,15

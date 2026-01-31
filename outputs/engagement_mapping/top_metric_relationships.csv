@@ -1,0 +1,2 @@
+engagement_outcome,metric_name,metric_group,spearman_r,direction,fdr_q
+eng_like_rate,nima_prob_rating_7,Aesthetic appeal,0.9999999999999999,+,6.600047483655526e-23
